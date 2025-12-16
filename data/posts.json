@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "title": "Understanding Next.js Rendering Strategies",
+    "content": "Next.js offers multiple rendering strategies including CSR, SSR, SSG, and ISR. Each has its own advantages and use cases. CSR is ideal for dashboards, SSR for personalized content, SSG for blogs and documentation, and ISR combines the best of both worlds by allowing static pages to be updated after deployment."
+  },
+  {
+    "id": "2",
+    "title": "File-Based Routing in Next.js",
+    "content": "Next.js uses the filesystem as the routing API. In the Pages Router, every file in the pages directory automatically becomes a route. Dynamic routes use bracket notation [id].js, and catch-all routes use [...slug].js. The App Router introduces folder-based routing with special files like page.js and layout.js."
+  },
+  {
+    "id": "3",
+    "title": "React Server Components Explained",
+    "content": "Server Components represent a paradigm shift in React development. They execute exclusively on the server, can access databases directly, and don't increase the client-side JavaScript bundle. Client Components are marked with 'use client' and handle interactivity. This separation allows for optimal performance and developer experience."
+  },
+  {
+    "id": "4",
+    "title": "Incremental Static Regeneration (ISR)",
+    "content": "ISR allows you to update static pages after deployment without rebuilding the entire site. By setting a revalidate period, Next.js serves cached content while regenerating pages in the background. This combines the performance of static sites with the freshness of dynamic rendering."
+  },
+  {
+    "id": "5",
+    "title": "Optimizing Images and Fonts in Next.js",
+    "content": "The next/image component prevents layout shifts, automatically converts images to modern formats like WebP, and implements lazy loading. The next/font system eliminates FOUT by self-hosting fonts and using CSS size-adjust to match fallback font metrics. These optimizations significantly improve Core Web Vitals."
+  }
+]
